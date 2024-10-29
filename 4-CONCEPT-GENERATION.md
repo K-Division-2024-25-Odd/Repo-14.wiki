@@ -1,4 +1,9 @@
 ## 4.1 Identifying Functions
+1. Sense Hand as an input for gesture control
+2. Follow motion of hand, changing pitch and yaw
+3. Detecting object
+4. Closing claw after receiving input from user
+5. Grab object and move it elsewhere
 
 ## 4.2 Function Tree
 
