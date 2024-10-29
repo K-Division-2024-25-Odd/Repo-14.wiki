@@ -8,6 +8,7 @@ Humanoid Robot
 ## 1.3 Identifying Client's Objectives
 Step 1 - Prepare a list of objectives
 ![image](https://github.com/user-attachments/assets/56ac1881-f947-4b95-aea6-d80fb8504c05)
+
 ### Problem Statement V1.1
 Design a humanoid robotic arm that is portable, easy to use for beginners, durable and long-lasting which is also aesthetically pleasing and is semi automatic in use whilst also including an indicator for when the machine is turned on or off.
 
