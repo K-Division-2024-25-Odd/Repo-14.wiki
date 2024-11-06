@@ -3,7 +3,8 @@
 Humanoid Robot
 
 ## 1.1 Question Answer
-![image](https://github.com/user-attachments/assets/9ad057d9-c3c8-469b-bb4b-5b6551a34288)
+![Screenshot 2024-11-06 115809](https://github.com/user-attachments/assets/11900193-96a2-4efc-85a0-4df3f8072cca)
+
 
 ## 1.3 Identifying Client's Objectives
 Step 1 - Prepare a list of objectives
