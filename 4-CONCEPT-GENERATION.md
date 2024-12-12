@@ -18,11 +18,15 @@ Design 1
 Design 2
 ![image](https://github.com/user-attachments/assets/d425d53a-fedc-4a93-8c53-dc9e846dd271)
 Design 3
-![image](https://github.com/user-attachments/assets/f5f597de-cac7-4a64-943d-8661cfe24e47)
+![image](https://github.com/user-attachments/assets/255ec2c1-92b3-4210-b5c0-6de9f1253ff7)
+
 Design 4
-![image](https://github.com/user-attachments/assets/c854ed2d-862d-4199-9b26-e7cca8141488)
+![image](https://github.com/user-attachments/assets/d133c151-ddfb-4b91-8d51-d3e1d57f83af)
+
 Design 5
-![image](https://github.com/user-attachments/assets/2d640dbc-bad4-40d3-9acb-0f5e40f503e7)
+![image](https://github.com/user-attachments/assets/f7fd7728-5f7f-4b23-a265-c9cd93851d96)
+
+
 
 Selected Design 
 ![image](https://github.com/user-attachments/assets/429a35cb-3d6c-483d-b768-4148da3b25eb)
