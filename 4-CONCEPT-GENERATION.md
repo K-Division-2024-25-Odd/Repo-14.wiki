@@ -6,11 +6,11 @@
 5. Grab object and move it elsewhere
 
 ## 4.2 Function Tree
+![Screenshot (81)](https://github.com/user-attachments/assets/e17a559a-506b-441f-9154-13bce37c3a64)
 
-![image](https://github.com/user-attachments/assets/dca1a02e-59ec-48d2-a441-bd32f3cf9e8c)
 ## 4.3 Morphological Chart
+![Screenshot (83)](https://github.com/user-attachments/assets/21e91666-f375-427b-8683-02009f24f8be)
 
-![image](https://github.com/user-attachments/assets/2872446f-da2f-4dac-8140-87445d034ecd)
 ## 4.4 Generated Concepts
 
 Design 1 
